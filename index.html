@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>19c 발전소 × 리브위드 | AI 기반 역사·인문학 ESG 교육 플랫폼</title>
+    <meta name="description"
+        content="19c 발전소와 리브위드의 파트너십 제안 — AI 기술과 소셜 플랫폼이 결합한 '디지털 타임머신 교육' 및 서대문 형무소 역사 책자 오프라인 배포 캠페인" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ───────── NAVIGATION ───────── -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="brand-19c">19c 발전소</span>
+                <span class="brand-x">×</span>
+                <span class="brand-livewith">리브위드</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#background">배경 &amp; 목적</a></li>
+                <li><a href="#services">핵심 서비스</a></li>
+                <li><a href="#rnr">역할 분담</a></li>
+                <li><a href="#impact">기대 효과</a></li>
+                <li><a href="#contact" class="nav-cta">제안서 다운로드</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ───────── HERO ───────── -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="hero-particles" id="particles"></div>
+            <div class="newspaper-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>B2B / B2G ESG 파트너십 제안
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line-1">100년 전 기록이</span>
+                <span class="title-line-2">오늘의 <em>교육</em>이 됩니다</span>
+            </h1>
+            <p class="hero-subtitle">
+                AI 기반 근대 역사·인문학 ESG 교육 플랫폼<br />
+                <strong>온·오프라인 연계 서대문 형무소 역사 책자 배포 캠페인</strong>
+            </p>
+            <div class="hero-partners">
+                <div class="partner-chip">
+                    <div class="partner-icon p1">⚡</div>
+                    <div>
+                        <span class="partner-label">콘텐츠 &amp; AI 기술</span>
+                        <span class="partner-name">19c 발전소</span>
+                    </div>
+                </div>
+                <div class="partner-divider">×</div>
+                <div class="partner-chip">
+                    <div class="partner-icon p2">🌿</div>
+                    <div>
+                        <span class="partner-label">ESG 플랫폼 &amp; 매칭</span>
+                        <span class="partner-name">리브위드</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#services" class="btn-primary" id="heroExploreBtn">서비스 살펴보기</a>
+                <a href="#contact" class="btn-ghost" id="heroContactBtn">제안서 문의</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>아래로 스크롤</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M5 12l7 7 7-7" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ───────── STATS STRIP ───────── -->
+    <section class="stats-strip">
+        <div class="stats-container">
+            <div class="stat-item" data-count="10000" data-suffix="건+">
+                <span class="stat-number" id="stat1">0</span>
+                <span class="stat-label">근대 역사 DB 아카이브</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-count="1920" data-suffix="년대~">
+                <span class="stat-number" id="stat2">0</span>
+                <span class="stat-label">역사 기록 커버 시기</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-count="3" data-suffix="개">
+                <span class="stat-number" id="stat3">0</span>
+                <span class="stat-label">핵심 융합 서비스</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" data-count="100" data-suffix="%">
+                <span class="stat-number" id="stat4">0</span>
+                <span class="stat-label">투명 ESG 성과 공시</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────── BACKGROUND ───────── -->
+    <section id="background" class="section-background">
+        <div class="section-container">
+            <div class="section-label">01 — 사업 제안 배경 및 목적</div>
+            <h2 class="section-title">왜 지금, 이 파트너십인가?</h2>
+            <div class="background-grid">
+
+                <div class="bg-card" data-delay="0">
+                    <div class="bg-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" fill="url(#g1)" />
+                            <defs>
+                                <linearGradient id="g1" x1="4" y1="4" x2="44" y2="44">
+                                    <stop stop-color="#667eea" />
+                                    <stop offset="1" stop-color="#764ba2" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M16 28l6-8 4 6 4-10 4 12" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" fill="none" />
+                        </svg>
+                    </div>
+                    <h3>ESG 패러다임의 전환</h3>
+                    <p>현대 자본주의는 주주 중심에서 이해관계자 자본주의로 변화합니다. 기업은 사회 불평등 및 교육 격차 해소에 실질적으로 기여해야 하는 <strong>S(Social)
+                            책임</strong>을 요구받고 있습니다.</p>
+                </div>
+
+                <div class="bg-card" data-delay="100">
+                    <div class="bg-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" fill="url(#g2)" />
+                            <defs>
+                                <linearGradient id="g2" x1="4" y1="4" x2="44" y2="44">
+                                    <stop stop-color="#f093fb" />
+                                    <stop offset="1" stop-color="#f5576c" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M24 12v4M24 32v4M12 24h4M32 24h4M17 17l2.8 2.8M28.2 28.2l2.8 2.8M17 31l2.8-2.8M28.2 19.8l2.8-2.8"
+                                stroke="white" stroke-width="2.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>역사 교육의 현대화 필요성</h3>
+                    <p>가짜 뉴스와 정보 전염병(Infodemic)이 범람하는 시대에, 청소년들에게 근대 역사와 인문학(한자 등)을 통한 <strong>비판적 사고력 교육</strong>이
+                        절실합니다.</p>
+                </div>
+
+                <div class="bg-card" data-delay="200">
+                    <div class="bg-card-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" fill="url(#g3)" />
+                            <defs>
+                                <linearGradient id="g3" x1="4" y1="4" x2="44" y2="44">
+                                    <stop stop-color="#4facfe" />
+                                    <stop offset="1" stop-color="#00f2fe" />
+                                </linearGradient>
+                            </defs>
+                            <path
+                                d="M20 16h-4a2 2 0 00-2 2v14a2 2 0 002 2h16a2 2 0 002-2V18a2 2 0 00-2-2h-4m-8 0v-2a4 4 0 018 0v2m-8 0h8"
+                                stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                                fill="none" />
+                        </svg>
+                    </div>
+                    <h3>접근성 장벽 극복</h3>
+                    <p>100년 전의 귀중한 기록물은 고어와 한자어로 되어 있어 현대 세대가 접근하기 어렵습니다. AI 기술로 <strong>세대 간 역사 단절</strong>을 극복합니다.</p>
+                </div>
+
+                <div class="bg-card goal-card" data-delay="300">
+                    <div class="goal-label">핵심 목적</div>
+                    <blockquote>
+                        19c 발전소의 '역사 DB 및 AI 기술력'과 리브위드의 '사회적 임팩트 창출 및 기업 ESG 매칭 플랫폼'을 결합하여, <strong>전통 문화 보존과 디지털·오프라인
+                            교육 격차를 동시에 해소하는 B2B/B2G 대상의 공익형 교육 모델</strong>을 구축합니다.
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────── SERVICES ───────── -->
+    <section id="services" class="section-services">
+        <div class="section-container">
+            <div class="section-label">02 — 주요 융합 서비스</div>
+            <h2 class="section-title">세 가지 혁신 서비스</h2>
+            <p class="section-desc">온라인과 오프라인을 아우르는 입체적 ESG 캠페인 포트폴리오</p>
+
+            <!-- Service 1 -->
+            <div class="service-card service-card--left" id="service1">
+                <div class="service-visual visual-1">
+                    <div class="visual-screen">
+                        <div class="screen-header">
+                            <div class="screen-dot red"></div>
+                            <div class="screen-dot yellow"></div>
+                            <div class="screen-dot green"></div>
+                            <span>오늘의 역사 — 1923년 3월 1일</span>
+                        </div>
+                        <div class="screen-body">
+                            <div class="news-card-mock">
+                                <div class="news-date-tag">1923 · 03 · 01</div>
+                                <div class="news-title-mock">三·一節 紀念</div>
+                                <div class="news-translation">
+                                    <div class="trans-label">✦ AI 현대어 번역</div>
+                                    <div class="trans-text">3·1절 기념 — 전국 각지에서...</div>
+                                </div>
+                                <div class="hanja-chips">
+                                    <span class="hanja-chip">三 <em>석 삼</em></span>
+                                    <span class="hanja-chip">節 <em>마디 절</em></span>
+                                    <span class="hanja-chip">紀 <em>기록할 기</em></span>
+                                </div>
+                            </div>
+                            <div class="ai-badge">🤖 GPT-RAG 처리 완료</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-info">
+                    <div class="service-number">01</div>
+                    <h3>AI 기반 '100년 전 오늘 뉴스' 디지털 서비스</h3>
+                    <p>19c 발전소가 보유한 방대한 근대 기록물 데이터를 바탕으로, AI(GPT) RAG 모델을 활용해 1920년대 신문 기사를 현대어로 번역 및 요약합니다.</p>
+                    <ul class="service-features">
+                        <li>
+                            <span class="feat-icon">📰</span>
+                            <span>초·중등 눈높이에 맞는 '오늘의 역사' 콘텐츠 배달</span>
+                        </li>
+                        <li>
+                            <span class="feat-icon">🈶</span>
+                            <span>인터랙티브 챗봇을 통한 한자 및 고사성어 교육 (사이버 서당)</span>
+                        </li>
+                        <li>
+                            <span class="feat-icon">🧠</span>
+                            <span>GPT RAG(검색 증강 생성) 기반 정확도 높은 역사 검색</span>
+                        </li>
+                    </ul>
+                    <div class="service-tech-tags">
+                        <span class="tech-tag">GPT RAG</span>
+                        <span class="tech-tag">AI 번역</span>
+                        <span class="tech-tag">사이버 서당</span>
+                        <span class="tech-tag">한자 교육</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 2 — HIGHLIGHT -->
+            <div class="service-card service-card--center highlight-service" id="service2">
+                <div class="highlight-ribbon">O2O 핵심 캠페인</div>
+                <div class="service-info service-info--center">
+                    <div class="service-number">02</div>
+                    <h3>온·오프라인 연계(O2O) ESG 캠페인<br /><em>&lt;서대문 형무소 역사 책자&gt; 제작 및 배포</em></h3>
+                    <p>19c 발전소의 근대 뉴스 및 독립운동 기록(의열단, 서대문 형무소 수감 기록 등) 데이터를 시각화 및 현대화하여 오프라인 교육용 역사 책자로 제작합니다.</p>
+                </div>
+                <div class="book-flow-container">
+                    <div class="flow-step">
+                        <div class="flow-icon">📁</div>
+                        <div class="flow-label">19c 근대사<br />아카이브 데이터</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">🤖</div>
+                        <div class="flow-label">AI 시각화 &amp;<br />현대어 변환</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step highlight-step">
+                        <div class="flow-icon">📖</div>
+                        <div class="flow-label">역사 책자<br />제작 완성</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">🏢</div>
+                        <div class="flow-label">기업 후원<br />로고 삽입</div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-icon">🎁</div>
+                        <div class="flow-label">초중고 도서관<br />무상 배포</div>
+                    </div>
+                </div>
+                <div class="service-highlight-points">
+                    <div class="hlp-item">
+                        <div class="hlp-icon">👦</div>
+                        <div class="hlp-desc">디지털 접근성과 관계없이 <strong>모든 학생</strong>이 혜택을 받는 실물 콘텐츠</div>
+                    </div>
+                    <div class="hlp-item">
+                        <div class="hlp-icon">🏷️</div>
+                        <div class="hlp-desc">후원 기업 <strong>로고 &amp; 임직원 응원 메시지</strong> 삽입으로 가시적 브랜딩</div>
+                    </div>
+                    <div class="hlp-item">
+                        <div class="hlp-icon">📊</div>
+                        <div class="hlp-desc">연말 ESG 리포트의 <strong>즉시 활용 가능한 명확한 KPI</strong> 제공</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card service-card--right" id="service3">
+                <div class="service-info">
+                    <div class="service-number">03</div>
+                    <h3>리워드 &amp; 투명 성과 측정 대시보드 (리브위드 연동)</h3>
+                    <p>기업 ESG 자금이 어떻게 학습 콘텐츠(디지털 및 실물 책자)로 변환되어 보급되는지 실시간 지표로 시각화하는 대시보드를 운영합니다.</p>
+                    <ul class="service-features">
+                        <li>
+                            <span class="feat-icon">🏅</span>
+                            <span>온라인 학습 성취도에 따른 포인트 리워드 부여</span>
+                        </li>
+                        <li>
+                            <span class="feat-icon">🗺️</span>
+                            <span>오프라인 책자 수혜 기관 현황 실시간 데이터화</span>
+                        </li>
+                        <li>
+                            <span class="feat-icon">📈</span>
+                            <span>기업 S(Social) 영역 성과 자동 리포트 생성</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="service-visual visual-3">
+                    <div class="dashboard-mock">
+                        <div class="dash-title">ESG 성과 대시보드</div>
+                        <div class="dash-kpi-row">
+                            <div class="dash-kpi">
+                                <div class="kpi-value" id="kpiBooks">2,340</div>
+                                <div class="kpi-label">배포 책자 수</div>
+                                <div class="kpi-bar">
+                                    <div class="kpi-fill" style="width:78%"></div>
+                                </div>
+                            </div>
+                            <div class="dash-kpi">
+                                <div class="kpi-value">147</div>
+                                <div class="kpi-label">수혜 기관 수</div>
+                                <div class="kpi-bar">
+                                    <div class="kpi-fill kpi-fill--green" style="width:63%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dash-chart">
+                            <div class="chart-label">월별 학습 참여도</div>
+                            <div class="chart-bars">
+                                <div class="chart-bar" style="height:40%"><span>3월</span></div>
+                                <div class="chart-bar" style="height:55%"><span>4월</span></div>
+                                <div class="chart-bar" style="height:70%"><span>5월</span></div>
+                                <div class="chart-bar active" style="height:88%"><span>6월</span></div>
+                                <div class="chart-bar" style="height:95%"><span>7월</span></div>
+                            </div>
+                        </div>
+                        <div class="dash-badge">✅ S(Social) 리포트 자동 생성</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ───────── R&R TABLE ───────── -->
+    <section id="rnr" class="section-rnr">
+        <div class="section-container">
+            <div class="section-label">03 — 양사 R&amp;R</div>
+            <h2 class="section-title">완벽한 공공-민간 파트너십(PPP)</h2>
+            <p class="section-desc">19c 발전소의 <strong>콘텐츠·기술력</strong>과 리브위드의 <strong>플랫폼·영업력</strong>의 결합</p>
+
+            <div class="rnr-wrapper">
+                <div class="rnr-card rnr-19c">
+                    <div class="rnr-header">
+                        <div class="rnr-logo-area">
+                            <div class="rnr-emblem emblem-19c">⚡</div>
+                            <div>
+                                <div class="rnr-company">19c 발전소</div>
+                                <div class="rnr-role-tag">콘텐츠 &amp; AI 기술</div>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="rnr-list">
+                        <li>
+                            <span class="rnr-bullet">▲</span>
+                            서대문 형무소 등 근대사 아카이브 및 <strong>원천 데이터 제공</strong>
+                        </li>
+                        <li>
+                            <span class="rnr-bullet">▲</span>
+                            실물 책자 기획 및 디지털 사이버 서당 <strong>콘텐츠 고도화</strong>
+                        </li>
+                        <li>
+                            <span class="rnr-bullet">▲</span>
+                            문체부 출신 및 역사 연구소 네트워크를 통한 콘텐츠 감수 <strong>(공신력 확보)</strong>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rnr-intersection">
+                    <div class="rnr-intersection-inner">
+                        <div class="rnr-x">×</div>
+                        <div class="rnr-ppp">PPP<br /><small>공공-민간<br />파트너십</small></div>
+                    </div>
+                </div>
+
+                <div class="rnr-card rnr-livewith">
+                    <div class="rnr-header">
+                        <div class="rnr-logo-area">
+                            <div class="rnr-emblem emblem-livewith">🌿</div>
+                            <div>
+                                <div class="rnr-company">리브위드</div>
+                                <div class="rnr-role-tag">ESG 플랫폼 &amp; 매칭</div>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="rnr-list">
+                        <li>
+                            <span class="rnr-bullet rnr-bullet--green">▲</span>
+                            기업 ESG 담당자 대상 온·오프라인 교육 캠페인 <strong>제안 및 예산 유치</strong>
+                        </li>
+                        <li>
+                            <span class="rnr-bullet rnr-bullet--green">▲</span>
+                            서대문 형무소 책자 <strong>초중고 도서관 배포망 발굴 및 물류 실행</strong>
+                        </li>
+                        <li>
+                            <span class="rnr-bullet rnr-bullet--green">▲</span>
+                            예산 집행 내역 및 S(Social) 영역 <strong>성과 리포트 시스템 제공</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Stakeholder Win-Win -->
+            <div class="stakeholders">
+                <div class="stakeholder-title">모든 이해관계자의 Win-Win</div>
+                <div class="stakeholder-row">
+                    <div class="stakeholder-item" data-delay="0">
+                        <div class="sh-icon sh-icon--purple">⚡</div>
+                        <div class="sh-name">19c 발전소</div>
+                        <div class="sh-benefit">데이터·서비스 다각 수익화<br />&amp; 확산 속도 향상</div>
+                    </div>
+                    <div class="stakeholder-arrow">→</div>
+                    <div class="stakeholder-item" data-delay="100">
+                        <div class="sh-icon sh-icon--green">🌿</div>
+                        <div class="sh-name">리브위드</div>
+                        <div class="sh-benefit">차별화된 ESG 솔루션으로<br />기업 고객 경쟁력 강화</div>
+                    </div>
+                    <div class="stakeholder-arrow">→</div>
+                    <div class="stakeholder-item" data-delay="200">
+                        <div class="sh-icon sh-icon--blue">🏢</div>
+                        <div class="sh-name">후원 기업</div>
+                        <div class="sh-benefit">명확·가시적 ESG KPI<br />&amp; CSR 브랜딩 효과</div>
+                    </div>
+                    <div class="stakeholder-arrow">→</div>
+                    <div class="stakeholder-item" data-delay="300">
+                        <div class="sh-icon sh-icon--gold">📚</div>
+                        <div class="sh-name">수혜 초중고 학생</div>
+                        <div class="sh-benefit">역사 교육 접근성 향상<br />&amp; 인문학적 소양 함양</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────── IMPACT / KPI ───────── -->
+    <section id="impact" class="section-impact">
+        <div class="section-container">
+            <div class="section-label">04 — 파트너십 기대 효과</div>
+            <h2 class="section-title">측정 가능한 사회적 임팩트</h2>
+
+            <div class="impact-grid">
+                <div class="impact-card" data-delay="0">
+                    <div class="impact-icon">📖</div>
+                    <div class="impact-metric">OOO권</div>
+                    <div class="impact-title">역사 책자 무상 배포</div>
+                    <div class="impact-desc">전국 초·중·고등학교 도서관 배포 — 연말 ESG 리포트 즉시 활용 가능한 명확한 수치 KPI</div>
+                </div>
+                <div class="impact-card" data-delay="100">
+                    <div class="impact-icon">🏫</div>
+                    <div class="impact-metric">OOO개소</div>
+                    <div class="impact-title">수혜 기관 수</div>
+                    <div class="impact-desc">초등학교·중학교·고등학교 도서관 등 전국 학교 네트워크를 통한 확산</div>
+                </div>
+                <div class="impact-card" data-delay="200">
+                    <div class="impact-icon">📝</div>
+                    <div class="impact-metric">증가율 ↑</div>
+                    <div class="impact-title">한자 자격증 취득률</div>
+                    <div class="impact-desc">사이버 서당 온라인 학습 성취도 지표 — 기업 후원 성과의 정량적 근거 제시</div>
+                </div>
+                <div class="impact-card" data-delay="300">
+                    <div class="impact-icon">✅</div>
+                    <div class="impact-metric">S(Social)</div>
+                    <div class="impact-title">ESG 공시 활용 가능</div>
+                    <div class="impact-desc">글로벌 ESG 공시 기준(GRI, ISO 26000 등)에 부합하는 사회공헌 성과 데이터 자동 생성</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ───────── KILLER PHRASE ───────── -->
+    <section class="section-killer">
+        <div class="killer-bg">
+            <div class="killer-pattern"></div>
+        </div>
+        <div class="section-container">
+            <div class="killer-inner">
+                <div class="killer-label">Killer Phrase — 기업 고객 설득 메시지</div>
+                <blockquote class="killer-quote" id="killerQuote">
+                    <span class="quote-mark open">"</span>
+                    본 프로젝트는 <strong>100년 전의 위대한 기록(19c 발전소)</strong>을 오늘의 AI 기술과 소셜 플랫폼(리브위드)으로 재해석한 <em>'디지털 타임머신
+                        교육'</em> 사업입니다. 특히 기업의 후원으로 제작되는 <span class="highlight-text">&lt;서대문 형무소 역사 책자>&gt; 오프라인 배포
+                        캠페인</span>은, 전국 초중고 학생들에게 올바른 역사관과 인문학적 소양을 심어줌과 동시에 귀사의 ESG 리포트를 장식할 <strong>가장 가시적이고 숭고한 사회공헌
+                        실적</strong>이 될 것입니다.
+                    <span class="quote-mark close">"</span>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────── CONTACT / CTA ───────── -->
+    <section id="contact" class="section-contact">
+        <div class="section-container">
+            <div class="section-label">제안서 문의</div>
+            <h2 class="section-title">함께 역사를 만들어 갑시다</h2>
+            <p class="section-desc">기업 ESG 담당자 및 파트너십 관련 문의를 환영합니다.</p>
+
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-logo-area">
+                        <div class="contact-emblem">⚡</div>
+                        <div>
+                            <div class="contact-company">19c 발전소</div>
+                            <div class="contact-tagline">콘텐츠 &amp; AI 기술 파트너</div>
+                        </div>
+                    </div>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <span class="ci-icon">📌</span>
+                            <span>근대사 아카이브 &amp; AI 기술 문의</span>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="ci-icon">📧</span>
+                            <span>contact@19c-station.kr</span>
+                        </div>
+                    </div>
+                    <a href="mailto:contact@19c-station.kr" class="btn-contact btn-contact--purple"
+                        id="contactBtn19c">문의하기</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-logo-area">
+                        <div class="contact-emblem">🌿</div>
+                        <div>
+                            <div class="contact-company">리브위드</div>
+                            <div class="contact-tagline">ESG 플랫폼 &amp; 매칭 파트너</div>
+                        </div>
+                    </div>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <span class="ci-icon">📌</span>
+                            <span>기업 ESG 예산 유치 &amp; 캠페인 기획 문의</span>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="ci-icon">📧</span>
+                            <span>esg@livewith.co.kr</span>
+                        </div>
+                    </div>
+                    <a href="mailto:esg@livewith.co.kr" class="btn-contact btn-contact--green"
+                        id="contactBtnLivewith">문의하기</a>
+                </div>
+            </div>
+
+            <div class="proposal-download">
+                <div class="download-icon">📄</div>
+                <div class="download-text">
+                    <strong>파트너십 전체 제안서 PDF</strong>
+                    <span>상세 예산 계획 및 실행 로드맵 포함</span>
+                </div>
+                <button class="btn-download" id="downloadBtn" onclick="alert('제안서 PDF를 준비 중입니다. 이메일로 문의해 주세요.')">다운로드
+                    요청</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───────── FOOTER ───────── -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="footer-brand-text">19c 발전소 <span class="footer-x">×</span> 리브위드</span>
+                <p class="footer-tagline">100년 전 기록이 오늘의 교육이 됩니다</p>
+            </div>
+            <div class="footer-links">
+                <a href="#background">배경</a>
+                <a href="#services">서비스</a>
+                <a href="#rnr">역할</a>
+                <a href="#impact">효과</a>
+                <a href="#contact">문의</a>
+            </div>
+            <div class="footer-copy">
+                © 2025 19c 발전소 × 리브위드 파트너십 제안. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
